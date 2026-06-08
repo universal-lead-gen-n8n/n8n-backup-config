@@ -2,7 +2,6 @@ services:
   - type: web
     name: n8n-stable
     runtime: image
-    repo: https://github.com/universal-lead-gen-n8n/n8n-backup-config
     plan: free
     image:
       url: docker.io/n8nio/n8n:latest
