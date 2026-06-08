@@ -10,15 +10,15 @@ services:
       - key: DB_TYPE
         value: postgresdb
       - key: DB_POSTGRESDB_HOST
-        value: YOUR_NEON_HOST_HERE
+        value: ep-fancy-dream-aoyqgrpl-pooler.c-2.ap-southeast-1.aws.neon.tech
       - key: DB_POSTGRESDB_PORT
         value: "5432"
       - key: DB_POSTGRESDB_DATABASE
         value: neondb
       - key: DB_POSTGRESDB_USER
-        value: YOUR_NEON_USER_HERE
+        value: neondb_owner
       - key: DB_POSTGRESDB_PASSWORD
-        value: YOUR_NEON_PASSWORD_HERE
+        value: npg_xgvn1wjcJQ3l
       - key: WEBHOOK_URL
         value: https://n8n-stable.onrender.com
       - key: N8N_ENCRYPTION_KEY
