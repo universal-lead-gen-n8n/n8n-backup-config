@@ -1,0 +1,46 @@
+# Exported from Render on 2026-06-08T18:10:55Z
+version: "1"
+projects:
+- name: My project
+  environments:
+  - name: Production
+    services:
+    - type: web
+      name: universal-lead-gen-n8n
+      runtime: image
+      image:
+        url: docker.io/n8nio/n8n:latest
+      plan: free
+      envVars:
+      - key: N8N_ENCRYPTION_KEY
+        sync: false
+      - key: N8N_BASIC_AUTH_PASSWORD
+        sync: false
+      - key: N8N_BASIC_AUTH_USER
+        sync: false
+      - key: N8N_BASIC_AUTH_ACTIVE
+        sync: false
+      - key: WEBHOOK_URL
+        sync: false
+      - key: N8N_PROTOCOL
+        sync: false
+      - key: N8N_PORT
+        sync: false
+      - key: N8N_HOST
+        sync: false
+      - key: DB_POSTGRESDB_SSL_REJECT_UNAUTHORIZED
+        sync: false
+      - key: DB_POSTGRESDB_PASSWORD
+        sync: false
+      - key: DB_POSTGRESDB_USER
+        sync: false
+      - key: DB_POSTGRESDB_DATABASE
+        sync: false
+      - key: DB_POSTGRESDB_PORT
+        sync: false
+      - key: DB_POSTGRESDB_HOST
+        sync: false
+      - key: DB_TYPE
+        sync: false
+      region: singapore
+      autoDeployTrigger: commit
